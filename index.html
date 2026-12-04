@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Chrome Dino (Enhanced)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body class="day">
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-container">
+                <div id="high-score">HI 00000</div>
+                <div id="current-score">00000</div>
+            </div>
+            <div id="overlay" class="visible">
+                <div id="start-screen" class="screen">
+                    <h1>DINO RUN</h1>
+                    <p>SPACE / UP to Jump<br>DOWN to Duck</p>
+                    <button id="start-button">START</button>
+                </div>
+                <div id="countdown-screen" class="screen hidden">
+                    <div id="countdown-number">3</div>
+                </div>
+                <div id="game-over-screen" class="screen hidden">
+                    <h2 class="game-over-text">GAME OVER</h2>
+                    <p>SCORE: <span id="final-score">0</span></p>
+                    <div id="ranking-container">
+                        <h3>TOP 4 RANKING</h3>
+                        <ol id="ranking-list"></ol>
+                    </div>
+                    <button id="restart-button">RETRY</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
